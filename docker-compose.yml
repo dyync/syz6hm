@@ -83,7 +83,7 @@ services:
       - redis
     restart: unless-stopped
     
-  imgg:
+  tts:
     build:
       context: ./tts
     ports:
